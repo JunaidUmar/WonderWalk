@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wonder Walk</title>
+  <meta
+    name="description"
+    content="Wonder Walk creates personalized walking plans, guided daily workouts, and simple progress tracking to help users build healthier habits."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              primary: "#F66199",
+              accent: "#FD819C",
+              soft: "#FAF8F9",
+              line: "#E9E9E9",
+              muted: "#666666",
+              ui: "#FF7AAC"
+            },
+            surface: "#FFFFFF",
+            canvas: "#F5F5F5",
+            ink: "#111111"
+          },
+          fontFamily: {
+            sans: ["Mulish", "ui-sans-serif", "system-ui", "sans-serif"]
+          },
+          boxShadow: {
+            soft: "0 12px 30px rgba(0, 0, 0, 0.06)"
+          },
+          borderRadius: {
+            card: "1rem",
+            panel: "1.5rem"
+          },
+          spacing: {
+            18: "4.5rem",
+            22: "5.5rem"
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-canvas font-sans text-ink antialiased">
+  <header class="sticky top-0 z-30 border-b border-black/5 bg-canvas/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 sm:px-5 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+      <div class="flex items-center justify-between gap-4">
+        <a href="index.html" class="text-xl font-extrabold tracking-tight text-brand-primary">
+          Wonder Walk
+        </a>
+        <a
+          href="#contact"
+          class="inline-flex min-h-11 items-center justify-center rounded-card bg-brand-primary px-5 text-sm font-bold text-white shadow-soft transition duration-200 hover:-translate-y-0.5 hover:bg-brand-accent hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-brand-primary/30 lg:hidden"
+        >
+          Contact
+        </a>
+      </div>
+
+      <nav
+        aria-label="Primary"
+        class="flex flex-wrap items-center gap-x-5 gap-y-3 text-sm font-semibold text-brand-muted lg:justify-end"
+      >
+        <a href="#features" class="transition duration-200 hover:text-ink">Features</a>
+        <a href="#about" class="transition duration-200 hover:text-ink">About</a>
+        <a href="#contact" class="transition duration-200 hover:text-ink">Contact</a>
+        <a
+          href="https://junaidumar.github.io/wonder-walk-legal/privacy.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="transition duration-200 hover:text-ink"
+        >
+          Privacy
+        </a>
+        <a
+          href="#contact"
+          class="hidden min-h-11 items-center justify-center rounded-card border border-brand-line bg-surface px-5 text-sm font-bold text-ink transition duration-200 hover:-translate-y-0.5 hover:border-brand-primary/30 hover:text-brand-primary hover:shadow-soft focus:outline-none focus:ring-2 focus:ring-brand-primary/20 lg:inline-flex"
+        >
+          Get in Touch
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="px-4 pb-16 pt-8 sm:px-5 sm:pb-18 sm:pt-12 lg:px-8 lg:pb-22 lg:pt-16">
+      <div class="mx-auto max-w-6xl">
+        <div class="overflow-hidden rounded-panel bg-gradient-to-br from-brand-primary via-brand-primary to-brand-accent shadow-soft">
+          <div class="grid gap-10 px-6 py-10 sm:px-8 sm:py-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:gap-14 lg:px-12 lg:py-16">
+            <div class="max-w-2xl">
+              <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-white/80">
+                Personalized walking plans
+              </p>
+              <h1 class="mt-4 max-w-xl text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl">
+                Walk your way to a healthier life.
+              </h1>
+              <p class="mt-5 max-w-2xl text-base leading-7 text-white/88 sm:text-lg sm:leading-8">
+                Wonder Walk helps users stay consistent with guided daily workouts, adaptive step goals,
+                progress tracking, and streak-based motivation designed for real life.
+              </p>
+              <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href="#contact"
+                  class="inline-flex min-h-14 items-center justify-center rounded-card bg-white px-6 text-base font-extrabold text-brand-primary shadow-soft transition duration-200 hover:-translate-y-0.5 hover:bg-white/95 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-white/60"
+                >
+                  Start Your Walking Journey
+                </a>
+                <a
+                  href="#features"
+                  class="inline-flex min-h-14 items-center justify-center rounded-card border border-white/20 bg-white/10 px-6 text-base font-bold text-white transition duration-200 hover:-translate-y-0.5 hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-white/30"
+                >
+                  View Features
+                </a>
+              </div>
+            </div>
+
+            <aside class="w-full">
+              <div class="rounded-panel bg-white/12 p-4 ring-1 ring-white/15 backdrop-blur sm:p-5">
+                <div class="rounded-panel bg-white/96 p-5 shadow-soft sm:p-6">
+                  <p class="text-sm font-extrabold uppercase tracking-[0.14em] text-brand-primary">
+                    Why it works
+                  </p>
+                  <div class="mt-5 space-y-4">
+                    <div class="rounded-card border border-brand-line/70 bg-canvas p-4">
+                      <p class="text-sm font-bold text-ink">Daily workout structure</p>
+                      <p class="mt-1 text-sm leading-6 text-brand-muted">
+                        Guided targets for time, calories, and distance keep each walk focused and clear.
+                      </p>
+                    </div>
+                    <div class="rounded-card border border-brand-line/70 bg-canvas p-4">
+                      <p class="text-sm font-bold text-ink">Progress users can understand</p>
+                      <p class="mt-1 text-sm leading-6 text-brand-muted">
+                        Clean reports, streaks, and milestone rewards make consistency easy to follow.
+                      </p>
+                    </div>
+                    <div class="rounded-card border border-brand-line/70 bg-canvas p-4">
+                      <p class="text-sm font-bold text-ink">Built for real routines</p>
+                      <p class="mt-1 text-sm leading-6 text-brand-muted">
+                        Walking plans are structured to feel approachable, sustainable, and motivating.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="px-4 py-16 sm:px-5 lg:px-8 lg:py-20">
+      <div class="mx-auto max-w-6xl">
+        <div class="max-w-2xl">
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-brand-primary">Features</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
+            Everything users need to stay moving.
+          </h2>
+          <p class="mt-4 text-base leading-7 text-brand-muted">
+            The product experience is focused on clarity, motivation, and a walking routine that feels easy
+            to return to every day.
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-5">
+          <article class="rounded-panel bg-surface p-6 shadow-soft transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <h3 class="text-lg font-extrabold text-ink">Personalized Plans</h3>
+            <p class="mt-3 text-sm leading-6 text-brand-muted">
+              Tailored walking plans based on goals, fitness level, and daily routine.
+            </p>
+          </article>
+          <article class="rounded-panel bg-surface p-6 shadow-soft transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <h3 class="text-lg font-extrabold text-ink">Guided Workouts</h3>
+            <p class="mt-3 text-sm leading-6 text-brand-muted">
+              Structured daily sessions with clear time, calorie, and distance targets.
+            </p>
+          </article>
+          <article class="rounded-panel bg-surface p-6 shadow-soft transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <h3 class="text-lg font-extrabold text-ink">Adaptive Step Goals</h3>
+            <p class="mt-3 text-sm leading-6 text-brand-muted">
+              Step targets that support the plan and encourage steady daily activity.
+            </p>
+          </article>
+          <article class="rounded-panel bg-surface p-6 shadow-soft transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <h3 class="text-lg font-extrabold text-ink">Progress Reports</h3>
+            <p class="mt-3 text-sm leading-6 text-brand-muted">
+              Clean reporting for steps, calories, distance, streaks, and milestones.
+            </p>
+          </article>
+          <article class="rounded-panel bg-surface p-6 shadow-soft transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <h3 class="text-lg font-extrabold text-ink">Streak Rewards</h3>
+            <p class="mt-3 text-sm leading-6 text-brand-muted">
+              Milestone badges and reward-based momentum for long-term consistency.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="bg-brand-soft px-4 py-16 sm:px-5 lg:px-8 lg:py-20">
+      <div class="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[0.92fr_1.08fr] lg:items-start lg:gap-12">
+        <div class="max-w-lg">
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-brand-primary">About</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
+            A modern fitness app built around walking.
+          </h2>
+          <p class="mt-4 text-base leading-7 text-brand-muted">
+            Wonder Walk is designed for people who want a more sustainable approach to health, fitness,
+            and daily movement.
+          </p>
+        </div>
+        <div class="rounded-panel bg-surface p-6 shadow-soft sm:p-8 lg:p-9">
+          <p class="text-base leading-7 text-brand-muted">
+            Instead of strict routines or high-pressure programs, Wonder Walk focuses on walking as a
+            practical habit users can actually keep. Personalized plans, guided sessions, simple reporting,
+            and built-in motivation help make progress feel clear and achievable over time.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="px-4 py-16 sm:px-5 lg:px-8 lg:py-20">
+      <div class="mx-auto max-w-6xl">
+        <div class="rounded-panel bg-surface p-6 shadow-soft sm:p-8 lg:p-10">
+          <div class="max-w-2xl">
+            <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-brand-primary">Contact</p>
+            <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">Get in touch</h2>
+            <p class="mt-4 text-base leading-7 text-brand-muted">
+              Have questions, partnership ideas, or product feedback? We’d love to hear from you.
+            </p>
+          </div>
+
+          <div class="mt-8 grid gap-4 md:grid-cols-2">
+            <a
+              href="mailto:hello@yourdomain.com"
+              class="rounded-panel border border-brand-line bg-canvas p-5 transition duration-200 hover:-translate-y-0.5 hover:border-brand-primary/30 hover:shadow-soft"
+            >
+              <p class="text-sm font-extrabold uppercase tracking-[0.14em] text-brand-primary">Email</p>
+              <p class="mt-3 text-lg font-bold text-ink">hello@yourdomain.com</p>
+            </a>
+            <a
+              href="tel:+10000000000"
+              class="rounded-panel border border-brand-line bg-canvas p-5 transition duration-200 hover:-translate-y-0.5 hover:border-brand-primary/30 hover:shadow-soft"
+            >
+              <p class="text-sm font-extrabold uppercase tracking-[0.14em] text-brand-primary">Phone</p>
+              <p class="mt-3 text-lg font-bold text-ink">+1 (000) 000-0000</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-brand-line bg-surface px-4 py-12 sm:px-5 lg:px-8">
+    <div class="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.2fr_0.8fr_0.8fr] lg:gap-12">
+      <div class="max-w-md">
+        <p class="text-xl font-extrabold tracking-tight text-brand-primary">Wonder Walk</p>
+        <p class="mt-4 text-sm leading-6 text-brand-muted">
+          Personalized walking plans for healthier habits, steady progress, and long-term results.
+        </p>
+      </div>
+
+      <div>
+        <p class="text-sm font-extrabold uppercase tracking-[0.14em] text-ink">Navigation</p>
+        <div class="mt-4 grid gap-3 text-sm font-semibold text-brand-muted">
+          <a href="#features" class="transition duration-200 hover:text-ink">Features</a>
+          <a href="#about" class="transition duration-200 hover:text-ink">About</a>
+          <a href="#contact" class="transition duration-200 hover:text-ink">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-sm font-extrabold uppercase tracking-[0.14em] text-ink">Legal</p>
+        <div class="mt-4 grid gap-3 text-sm font-semibold text-brand-muted">
+          <a
+            href="https://junaidumar.github.io/wonder-walk-legal/privacy.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="transition duration-200 hover:text-ink"
+          >
+            Privacy Policy
+          </a>
+          <a
+            href="https://junaidumar.github.io/wonder-walk-legal/subscription.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="transition duration-200 hover:text-ink"
+          >
+            Terms of Use
+          </a>
+          <a
+            href="https://junaidumar.github.io/wonder-walk-legal/terms.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="transition duration-200 hover:text-ink"
+          >
+            Subscription Terms
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mx-auto mt-10 max-w-6xl border-t border-brand-line pt-5 text-sm text-brand-muted">
+      &copy; 2026 Wonder Walk. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
